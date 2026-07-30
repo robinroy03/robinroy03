@@ -1,2 +1,3 @@
 - [Kimu: Web Video Editor](https://github.com/trykimu/videoeditor)
 - [Pronouncey: Real-World English Pronunciation from Native Speakers](https://chromewebstore.google.com/detail/pronouncey-real-world-eng/kgjbnggfkdndfpcmngnfpikgjnhdaedn)
+- [CVE-2026-66000](https://github.com/frappe/frappe/security/advisories/GHSA-wcm9-vvcc-r8pr) / [CVE-2026-66058](https://github.com/frappe/frappe/security/advisories/GHSA-fgx7-fvpx-mw3g) / [CVE-2026-66059](https://github.com/frappe/frappe/security/advisories/GHSA-7vpf-q96h-59x4)
